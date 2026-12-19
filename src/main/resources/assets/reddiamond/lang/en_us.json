@@ -1,0 +1,16 @@
+{
+  "item.reddiamond.red_diamond": "Red Diamond",
+  "item.reddiamond.red_diamond.tooltip": "It is alive. Carry it and it will bond with you.",
+  "item.reddiamond.red_diamond.tooltip2": "Right click: open the bond screen",
+  "item.reddiamond.red_wings": "Crimson Wings",
+  "item.reddiamond.red_wings.tooltip": "A gift from the Red Diamond. Equip on the chest slot.",
+  "item.reddiamond.red_helmet": "Crimson Helmet",
+  "item.reddiamond.red_chestplate": "Crimson Chestplate",
+  "item.reddiamond.red_leggings": "Crimson Leggings",
+  "item.reddiamond.red_boots": "Crimson Boots",
+  "itemGroup.reddiamond": "Red Diamond",
+  "key.categories.reddiamond": "Red Diamond",
+  "key.reddiamond.progress": "Bond screen",
+  "key.reddiamond.powers": "Powers menu",
+  "key.reddiamond.boost": "Wing boost"
+}

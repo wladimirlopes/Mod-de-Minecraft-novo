@@ -1,0 +1,16 @@
+{
+  "item.reddiamond.red_diamond": "Diamante Vermelho",
+  "item.reddiamond.red_diamond.tooltip": "Ele está vivo. Carregue-o e ele se conectará a você.",
+  "item.reddiamond.red_diamond.tooltip2": "Botão direito: abrir a tela de conexão",
+  "item.reddiamond.red_wings": "Asas Rubras",
+  "item.reddiamond.red_wings.tooltip": "Presente do Diamante Vermelho. Equipe no peito.",
+  "item.reddiamond.red_helmet": "Elmo Rubro",
+  "item.reddiamond.red_chestplate": "Peitoral Rubro",
+  "item.reddiamond.red_leggings": "Calças Rubras",
+  "item.reddiamond.red_boots": "Botas Rubras",
+  "itemGroup.reddiamond": "Diamante Vermelho",
+  "key.categories.reddiamond": "Diamante Vermelho",
+  "key.reddiamond.progress": "Tela de conexão",
+  "key.reddiamond.powers": "Menu de poderes",
+  "key.reddiamond.boost": "Impulso das asas"
+}
